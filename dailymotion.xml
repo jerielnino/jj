@@ -6,6 +6,22 @@
         <tvg-name>The Djinns Wedding</tvg-name>
         <tvg-logo>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR21NNoyj5OYtolYwvlYStCULJU8YpGEFj-tdRwo2_7MMVpEuhMgmhGvXrn&amp;s=10</tvg-logo>
         <group-title>Movies</group-title>
-        <dailymotion-url>https://www.dailymotion.com/video/xc5cp8y</dailymotion-url>
+        <dailymotion-url>https://www.dailymotion.com/video/xc36dt6</dailymotion-url>
+    </channel>
+    <channel>
+        <channel-name>The Djinns Wedding</channel-name>
+        <tvg-id>example.tv</tvg-id>
+        <tvg-name>The Djinns Wedding</tvg-name>
+        <tvg-logo>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR21NNoyj5OYtolYwvlYStCULJU8YpGEFj-tdRwo2_7MMVpEuhMgmhGvXrn&amp;s=10</tvg-logo>
+        <group-title>Movies</group-title>
+        <dailymotion-url>https://www.dailymotion.com/video/xc36dta</dailymotion-url>
+    </channel>
+    <channel>
+        <channel-name>The Djinns Wedding</channel-name>
+        <tvg-id>example.tv</tvg-id>
+        <tvg-name>The Djinns Wedding</tvg-name>
+        <tvg-logo>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR21NNoyj5OYtolYwvlYStCULJU8YpGEFj-tdRwo2_7MMVpEuhMgmhGvXrn&amp;s=10</tvg-logo>
+        <group-title>Movies</group-title>
+        <dailymotion-url>https://www.dailymotion.com/video/xbqg9ma</dailymotion-url>
     </channel>
 </channels>
