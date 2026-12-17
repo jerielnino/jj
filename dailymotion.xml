@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
     <channel>
-        <channel-name>Germany vs Paraguay</channel-name>
+        <channel-name>The Djinns Wedding</channel-name>
         <tvg-id>example.tv</tvg-id>
-        <tvg-name>Example TV</tvg-name>
-        <tvg-logo>https://example.com/logo.png</tvg-logo>
-        <group-title>Entertainment</group-title>
-        <dailymotion-url>https://www.dailymotion.com/video/xajusuy</dailymotion-url>
+        <tvg-name>The Djinns Wedding</tvg-name>
+        <tvg-logo>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR21NNoyj5OYtolYwvlYStCULJU8YpGEFj-tdRwo2_7MMVpEuhMgmhGvXrn&s=10</tvg-logo>
+        <group-title>Movies</group-title>
+        <dailymotion-url>https://www.dailymotion.com/video/xc5cp8y</dailymotion-url>
     </channel>
 </channels>
