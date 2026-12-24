@@ -30,3 +30,6 @@ http://127.0.0.1:6095/stream?url=www.youtube.com/live/CKWFeepKqDA?si=ryUtXbJpbHY
 
 #EXTINF:-1 tvg-id="Spotify 24/7" tvg-logo="" group-title="Music",Spotify 24/7
 http://127.0.0.1:6095/stream?url=https://www.youtube.com/live/gTFH010_w4I?si=dCVbyskqkeqfOWLM
+
+#EXTINF:-1 tvg-id="7s Kerala" tvg-logo="",7s Kerala
+http://127.0.0.1:6095/stream?url=https://www.youtube.com/@sabithsmgvlog/live
